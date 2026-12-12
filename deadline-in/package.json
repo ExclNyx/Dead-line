@@ -1,0 +1,8 @@
+{
+  "name": "deadline-in",
+  "version": "1.0.0",
+  "description": "Ruang kerja halaman dan blok untuk mencatat deadline. Tanpa dependensi.",
+  "private": true,
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
